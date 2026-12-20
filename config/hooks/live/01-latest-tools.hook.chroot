@@ -1,0 +1,20 @@
+#!/bin/bash
+set -e
+
+mkdir -p /opt /usr/share/wordlists
+GH="https://github.com"
+
+# 1. लेटेस्ट Responder
+git clone --depth 1 "${GH}/lgandx/Responder.git" /opt/Responder
+ln -sf /opt/Responder/Responder.py /usr/local/bin/responder
+chmod +x /opt/Responder/Responder.py
+
+# 2. जरूरी SecLists वर्डलिस्ट्स
+git clone --depth 1 --filter=blob:none --sparse "${GH}/danielmiessler/SecLists.git" /usr/share/wordlists/seclists
+cd /usr/share/wordlists/seclists
+git sparse-checkout set Discovery/Web-Content Passwords/Leaked-Databases Usernames
+cd /
+
+# 3. Brave Browser इंस्टॉल करें (लोकल कॉपी की गई रिपॉजिटरी से)
+apt-get update && apt-get install -y brave-browser
+apt-get clean

@@ -1,0 +1,12 @@
+nmap
+masscan
+wireshark
+aircrack-ng
+sqlmap
+nikto
+hydra
+john
+hashcat
+netcat-traditional
+ffuf
+gobuster

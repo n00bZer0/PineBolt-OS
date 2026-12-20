@@ -1,0 +1,13 @@
+*.iso
+*.img
+*.tar
+*.sha256
+*.md5
+*.packages
+*.files
+*.contents
+chroot/
+binary/
+cache/
+.build/
+local/
