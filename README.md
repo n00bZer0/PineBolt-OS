@@ -176,6 +176,11 @@ qemu-system-x86_64 -m 2048 -enable-kvm -cdrom PineBolt-Security-OS-2.0-amd64.iso
 ```
 
 ---
+### Installing to Disk (Optional)
+To install PineBolt permanently on your SSD/HDD or VM:
+- Double-click **Install PineBolt OS** on the desktop, launch it from `Super + Space`, or run:
+  ```bash
+  sudo pinebolt-install
 
 ## 🛠 Building from Source
 
