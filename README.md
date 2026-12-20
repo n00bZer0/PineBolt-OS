@@ -293,4 +293,5 @@ Tool policy: a tool belongs in PineBolt only if it is actively maintained, insta
 
 ## 📄 License
 
-Add your chosen license here and include the matching `LICENSE` file in the repository.
+This project is licensed under the **GNU General Public License v3.0 (GPL-3.0)** — see the [LICENSE](LICENSE) file for details.
+
